@@ -1,826 +1,300 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Required meta tags -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-
-    <!-- Title -->
-    <title>Attendance Calculator | Free Online Attendance Tracking Tool for Students & Teachers | Calculate Attendance Percentage</title>
-
-    <!-- Meta Description -->
-    <meta name="description" content="Free online Attendance Calculator - Calculate attendance percentage instantly, track attendance records, and manage attendance efficiently. Perfect for students, teachers, and professionals. No signup required. Get instant results and attendance insights.">
-
-    <!-- Keywords -->
-    <meta name="keywords" content="attendance calculator, attendance management, attendance tracker, attendance percentage calculator, free attendance tool, online attendance system, student attendance tracker, teacher attendance tool, professional attendance management, college attendance calculator, university attendance tracker, attendance percentage, calculate attendance, attendance insights">
-
-    <!-- Author -->
-    <meta name="author" content="Thirumalesh Pinninti">
-    <meta name="creator" content="Thirumalesh Pinninti">
-    <meta name="publisher" content="Thirumalesh Pinninti">
-    <meta name="copyright" content="Copyright © 2024 Thirumalesh Pinninti">
-
-    <!-- Open Graph Meta Tags for Social Sharing -->
-    <meta property="og:title" content="Attendance Calculator | Free Online Attendance Tracking Tool">
-    <meta property="og:description" content="Calculate attendance percentage instantly, track attendance records, and manage attendance efficiently. Perfect for students, teachers, and professionals. No signup required. Get instant results and attendance insights.">
-    <meta property="og:image" content="https://raw.githubusercontent.com/thirumaleshp/Attendance-calculator/main/attendance-calculator-thumbnail.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Attendance Calculator - Track and manage your attendance percentage">
-    <meta property="og:url" content="https://github.com/thirumaleshp/Attendance-calculator">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Attendance Calculator">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:locale:alternate" content="en_GB">
-
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@thirumaleshp">
-    <meta name="twitter:creator" content="@thirumaleshp">
-    <meta name="twitter:title" content="Attendance Calculator | Free Online Attendance Tracking Tool">
-    <meta name="twitter:description" content="Calculate attendance percentage instantly, track attendance records, and manage attendance efficiently. Perfect for students, teachers, and professionals. No signup required. Get instant results and attendance insights.">
-    <meta name="twitter:image" content="https://raw.githubusercontent.com/thirumaleshp/Attendance-calculator/main/attendance-calculator-thumbnail.png">
-    <meta name="twitter:image:alt" content="Attendance Calculator Interface - Track and manage your attendance percentage">
-
-    <!-- Additional Meta Tags -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="language" content="English">
-    <meta name="revisit-after" content="7 days">
-    <meta name="theme-color" content="#f8f4f9">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="format-detection" content="telephone=no">
-    <meta name="HandheldFriendly" content="true">
-    <meta name="application-name" content="Attendance Calculator">
-    <meta name="msapplication-TileColor" content="#f8f4f9">
-    <meta name="msapplication-TileImage" content="attendance-calculator-thumbnail.png">
-
-    <!-- Favicon -->
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
-    <link rel="apple-touch-icon" href="attendance-calculator-thumbnail.png">
-    <link rel="apple-touch-icon-precomposed" href="attendance-calculator-thumbnail.png">
-    <link rel="mask-icon" href="attendance-calculator-thumbnail.png" color="#a78bfa">
-
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://github.com/thirumaleshp/Attendance-calculator">
-
-    <!-- Structured Data for Rich Results -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "Attendance Calculator",
-        "description": "Free online tool to calculate and manage attendance efficiently",
-        "url": "https://github.com/thirumaleshp/Attendance-calculator",
-        "applicationCategory": "UtilityApplication",
-        "operatingSystem": "Any",
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "USD"
-        },
-        "author": {
-            "@type": "Person",
-            "name": "Hemanth kumar",
-            "url": "https://hemanthk.me"
-        },
-        "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "ratingCount": "150",
-            "bestRating": "5",
-            "worstRating": "1"
-        },
-        "featureList": [
-            "Calculate attendance percentage",
-            "Track attendance records",
-            "Instant results",
-            "No signup required",
-            "Mobile friendly",
-            "Attendance insights",
-            "Share results",
-            "Download results"
-        ],
-        "browserRequirements": "Requires JavaScript. Works in all modern browsers.",
-        "softwareVersion": "1.0.0",
-        "screenshot": "https://raw.githubusercontent.com/thirumaleshp/Attendance-calculator/main/attendance-calculator-thumbnail.png"
-    }
-    </script>
-
-    <!-- Additional Structured Data for FAQ -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [{
-            "@type": "Question",
-            "name": "How do I calculate my attendance percentage?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Enter your total number of classes and classes attended. The calculator will automatically compute your attendance percentage and provide additional insights."
-            }
-        }, {
-            "@type": "Question",
-            "name": "Is this attendance calculator free to use?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, this attendance calculator is completely free to use. No signup or registration is required."
-            }
-        }, {
-            "@type": "Question",
-            "name": "Can I share my attendance results?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, you can share your attendance results directly from the calculator. The tool provides options to share via social media or download as an image."
-            }
-        }, {
-            "@type": "Question",
-            "name": "Does this work on mobile devices?",
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes, the attendance calculator is fully responsive and works perfectly on all devices including mobile phones and tablets."
-            }
-        }]
-    }
-    </script>
-
-    <!-- Additional Structured Data for BreadcrumbList -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [{
-            "@type": "ListItem",
-            "position": 1,
-            "name": "Home",
-            "item": "https://github.com/Hemanth20044"
-        }, {
-            "@type": "ListItem",
-            "position": 2,
-            "name": "Attendance Calculator",
-            "item": "https://github.com/thirumaleshp/Attendance-calculator"
-        }]
-    }
-    </script>
-
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
-
-    <!-- Stylesheets and other resources -->
-    <style>
-        /* --- MINIMALIST PASTEL UI / UX STYLES --- */
-
-        :root {
-            /* Pastel Palette */
-            --bg-color: #D3D3D3;            /* Very light grey background */
-            --container-bg: #ffffff;        /* Pure white container */
-            --text-primary: #4a4a5e;        /* Soft dark purple-gray for main text */
-            --text-secondary: #8b8b9e;      /* Muted purple-gray for secondary text */
-            --accent-primary: #a78bfa;      /* Soft lavender purple */
-            --accent-secondary: #c4b5fd;    /* Lighter lavender */
-            --accent-hover: #9078e8;        /* Slightly darker purple for hover */
-            --border-light: #f3e8ff;        /* Very light purple border */
-            --border-medium: #e9d5ff;       /* Light purple border */
-            --success-pastel: #bbf7d0;      /* Soft mint green */
-            --warning-pastel: #fde68a;      /* Soft yellow */
-            --error-pastel: #fecaca;        /* Soft pink-red */
-        }
-
-        /* General Styles */
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
-            background: linear-gradient(135deg, #000000 0%, #000000 60%);
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-            margin: 0;
-            color: var(--text-primary);
-            padding: 20px;
-            box-sizing: border-box;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        .container {
-            background-color: var(--container-bg);
-            padding: 40px 45px;
-            border-radius: 24px;
-            box-shadow: 0 8px 32px rgba(167, 139, 250, 0.1),
-                        0 2px 8px rgba(167, 139, 250, 0.05);
-            max-width: 400px;
-            width: 100%;
-            text-align: left;
-            box-sizing: border-box;
-            border: 2px solid var(--border-light);
-            transition: box-shadow 0.3s ease;
-        }
-
-        .container:hover {
-            box-shadow: 0 12px 40px rgba(167, 139, 250, 0.15),
-                        0 4px 12px rgba(167, 139, 250, 0.08);
-        }
-
-        h1 {
-            color: var(--text-primary);
-            font-size: 26px;
-            margin-top: 0;
-            margin-bottom: 32px;
-            font-weight: 600;
-            text-align: center;
-            background: linear-gradient(135deg, var(--accent-primary), var(--accent-hover));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        label {
-            display: block;
-            margin-bottom: 8px;
-            font-size: 14px;
-            font-weight: 500;
-            color: var(--text-secondary);
-        }
-
-        input[type="number"] {
-            width: 100%;
-            padding: 12px 16px;
-            margin-bottom: 18px;
-            border: 2px solid var(--border-medium);
-            border-radius: 12px;
-            font-size: 16px;
-            background-color: var(--container-bg);
-            color: var(--text-primary);
-            box-sizing: border-box;
-            transition: all 0.3s ease;
-            -webkit-appearance: textfield;
-            -moz-appearance: textfield;
-            appearance: textfield;
-        }
-
-        input[type="number"]::-webkit-inner-spin-button,
-        input[type="number"]::-webkit-outer-spin-button {
-            -webkit-appearance: none;
-            margin: 0;
-        }
-
-        input[type="number"]:focus {
-            border-color: var(--accent-primary);
-            outline: none;
-            box-shadow: 0 0 0 4px rgba(167, 139, 250, 0.1);
-            background-color: #fefeff;
-        }
-
-        input[type="number"]::placeholder {
-            color: #c4b5fd;
-        }
-
-        /* Error Message Style */
-        .error-message {
-            color: #dc2626;
-            font-size: 14px;
-            text-align: center;
-            margin-top: -8px;
-            margin-bottom: 16px;
-            min-height: 20px;
-            font-weight: 500;
-            background-color: var(--error-pastel);
-            padding: 8px 12px;
-            border-radius: 8px;
-            display: none;
-        }
-
-        .error-message:not(:empty) {
-            display: block;
-        }
-
-        button[type="submit"] {
-            width: 100%;
-            background: linear-gradient(135deg, var(--accent-primary), var(--accent-hover));
-            color: #ffffff;
-            padding: 14px;
-            border: none;
-            border-radius: 12px;
-            cursor: pointer;
-            font-size: 16px;
-            font-weight: 600;
-            transition: all 0.3s ease;
-            margin-top: 8px;
-            box-shadow: 0 4px 12px rgba(167, 139, 250, 0.3);
-        }
-
-        button[type="submit"]:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(167, 139, 250, 0.4);
-        }
-
-        button[type="submit"]:active {
-            transform: translateY(0);
-            box-shadow: 0 2px 8px rgba(167, 139, 250, 0.3);
-        }
-
-        /* Results Area Styling */
-        .result {
-            text-align: left;
-            margin-top: 32px;
-            padding: 20px;
-            border-radius: 16px;
-            background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%);
-            border: 2px solid var(--border-light);
-        }
-
-        .result p {
-            margin: 10px 0;
-            font-size: 15px;
-            color: var(--text-secondary);
-            line-height: 1.6;
-        }
-
-        .result p:first-child {
-            margin-top: 0;
-        }
-
-        .result p:last-child {
-            margin-bottom: 0;
-        }
-
-        /* Style the main percentage result */
-        #attendancePercentage {
-            font-size: 20px;
-            color: var(--text-primary);
-            font-weight: 600;
-            margin-bottom: 16px;
-            padding: 12px;
-            background-color: #ffffff;
-            border-radius: 10px;
-            border-left: 4px solid var(--accent-primary);
-        }
-
-        #attendancePercentage strong {
-            font-size: 1.2em;
-            font-weight: 700;
-            background: linear-gradient(135deg, var(--accent-primary), var(--accent-hover));
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            background-clip: text;
-        }
-
-        /* Style other result numbers */
-        .result p strong {
-            color: var(--accent-primary);
-            font-weight: 600;
-        }
-
-        /* Link styling */
-        a {
-            display: inline-block;
-            margin-top: 24px;
-            padding: 8px 16px;
-            color: var(--text-secondary);
-            text-decoration: none;
-            font-size: 13px;
-            font-weight: 500;
-            transition: all 0.3s ease;
-            border-radius: 8px;
-        }
-
-        a:hover {
-            color: var(--accent-primary);
-            background-color: var(--border-light);
-            text-decoration: none;
-        }
-
-        .link-container {
-            text-align: center;
-        }
-
-        form br {
-            display: none;
-        }
-
-        /* Share and Download Buttons - Pastel Style */
-        .share-button, .download-button {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, var(--accent-primary), var(--accent-hover));
-            color: #ffffff;
-            border: none;
-            border-radius: 10px;
-            padding: 10px 18px;
-            font-size: 14px;
-            font-weight: 600;
-            cursor: pointer;
-            margin: 6px;
-            transition: all 0.3s ease;
-            width: 48%;
-            box-shadow: 0 2px 8px rgba(167, 139, 250, 0.25);
-        }
-
-        .share-button:hover, .download-button:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(167, 139, 250, 0.35);
-        }
-
-        .share-button:active, .download-button:active {
-            transform: translateY(0);
-            box-shadow: 0 2px 6px rgba(167, 139, 250, 0.25);
-        }
-
-        .share-button svg, .download-button svg {
-            margin-right: 8px;
-        }
-
-        /* Style for the share buttons container */
-        .share-container {
-            display: flex;
-            justify-content: center;
-            margin-top: 16px;
-            flex-wrap: wrap;
-        }
-
-        /* Message for devices that don't support sharing */
-        #shareNotSupported {
-            display: none;
-            color: var(--text-secondary);
-            font-size: 12px;
-            text-align: center;
-            margin-top: 8px;
-            font-style: italic;
-        }
-
-        /* Mobile responsive adjustments */
-        @media (max-width: 480px) {
-            .container {
-                padding: 32px 28px;
-            }
-
-            h1 {
-                font-size: 24px;
-            }
-        }
-    </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Calculator – Check %, Classes to Attend &amp; Safe Bunks</title>
+<meta name="description" content="Free attendance calculator for students. Enter total and attended classes to see your percentage, how many classes you must attend to hit your target, or how many you can safely miss.">
+<meta name="author" content="Hemanth Kumar">
+<meta property="og:title" content="Attendance Calculator">
+<meta property="og:description" content="Check your attendance %, classes needed for your target, and safe bunks. No signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://github.com/Hemanth20044/Attendance-calculator">
+<meta name="theme-color" content="#0f1117">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Attendance Calculator",
+  "description": "Calculate attendance percentage, classes needed for a target and classes you can safely miss.",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+  "author": { "@type": "Person", "name": "Hemanth Kumar", "url": "https://hemanthk.me" }
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<style>
+:root {
+  --bg: #f4f5fb; --card: #ffffff; --text: #1c1e2b; --muted: #6b6f85;
+  --line: #e4e6f1; --accent: #6d5efc; --accent-2: #9a8cff;
+  --good: #16a34a; --warn: #d97706; --bad: #dc2626;
+  --good-bg: #dcfce7; --warn-bg: #fef3c7; --bad-bg: #fee2e2;
+  --track: #ebecf6; --shadow: 0 10px 40px rgba(60, 50, 160, .12);
+}
+:root[data-theme="dark"] {
+  --bg: #0f1117; --card: #171a24; --text: #eceef7; --muted: #8e93aa;
+  --line: #262a3a; --accent: #8b7dff; --accent-2: #b3a9ff;
+  --good: #4ade80; --warn: #fbbf24; --bad: #f87171;
+  --good-bg: #12301f; --warn-bg: #36290c; --bad-bg: #3a1618;
+  --track: #232738; --shadow: 0 10px 40px rgba(0, 0, 0, .5);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px;
+  background: var(--bg); color: var(--text);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; transition: background .3s, color .3s;
+}
+.card {
+  width: 100%; max-width: 420px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 24px; padding: 28px; box-shadow: var(--shadow);
+}
+header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
+h1 { margin: 0; font-size: 22px; letter-spacing: -.02em; }
+h1 span { color: var(--accent); }
+.sub { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.icon-btn {
+  border: 1px solid var(--line); background: transparent; color: var(--text);
+  width: 38px; height: 38px; border-radius: 12px; cursor: pointer; font-size: 16px;
+}
+.icon-btn:hover { border-color: var(--accent); }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); margin-bottom: 6px; text-transform: uppercase; letter-spacing: .05em; }
+input[type=number] {
+  width: 100%; padding: 13px 14px; font-size: 17px; font-weight: 600; color: var(--text);
+  background: var(--bg); border: 2px solid transparent; border-radius: 12px; outline: none;
+  transition: border-color .2s, box-shadow .2s; -moz-appearance: textfield;
+}
+input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; }
+input[type=number]:focus { border-color: var(--accent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 18%, transparent); }
+.target { margin-top: 16px; }
+.chips { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 2px; }
+.chip {
+  padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 600; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; color: var(--text); transition: all .15s;
+}
+.chip:hover { border-color: var(--accent); }
+.chip.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip.custom { width: 78px; text-align: center; padding: 8px 10px; font-family: inherit; }
+.error { display: none; margin-top: 14px; padding: 10px 12px; border-radius: 10px; font-size: 13px; font-weight: 500; background: var(--bad-bg); color: var(--bad); }
+.error.show { display: block; }
+.primary {
+  width: 100%; margin-top: 18px; padding: 14px; border: 0; border-radius: 14px; cursor: pointer;
+  font-size: 16px; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--accent) 35%, transparent); transition: transform .15s;
+}
+.primary:hover { transform: translateY(-2px); }
+.primary:active { transform: translateY(0); }
+#result { display: none; margin-top: 24px; padding-top: 24px; border-top: 1px dashed var(--line); animation: rise .35s ease; }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.ring-wrap { display: flex; align-items: center; gap: 20px; }
+.ring { position: relative; width: 124px; height: 124px; flex: none; }
+.ring svg { transform: rotate(-90deg); }
+.ring .track { stroke: var(--track); }
+.ring .bar { transition: stroke-dashoffset .8s cubic-bezier(.2, .8, .2, 1), stroke .3s; stroke-linecap: round; }
+.ring .pct { position: absolute; inset: 0; display: grid; place-items: center; font-size: 26px; font-weight: 800; letter-spacing: -.03em; }
+.pct small { font-size: 14px; font-weight: 700; color: var(--muted); }
+.stats { flex: 1; display: grid; gap: 8px; }
+.stat { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); }
+.stat b { color: var(--text); }
+.badge { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 4px; }
+.badge.good { background: var(--good-bg); color: var(--good); }
+.badge.warn { background: var(--warn-bg); color: var(--warn); }
+.badge.bad { background: var(--bad-bg); color: var(--bad); }
+.advice { margin-top: 20px; padding: 16px; border-radius: 16px; background: var(--bg); font-size: 15px; line-height: 1.55; }
+.advice strong { color: var(--accent); font-size: 1.15em; }
+.advice p { margin: 0; }
+.advice p + p { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.actions { display: flex; gap: 10px; margin-top: 16px; }
+.ghost {
+  flex: 1; padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: transparent;
+  color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; transition: border-color .15s;
+}
+.ghost:hover { border-color: var(--accent); }
+footer { margin-top: 22px; text-align: center; font-size: 13px; }
+footer a { color: var(--muted); text-decoration: none; }
+footer a:hover { color: var(--accent); }
+@media (max-width: 400px) { .card { padding: 22px; } .ring-wrap { flex-direction: column; align-items: stretch; } .ring { margin: 0 auto; } }
+</style>
 </head>
-
 <body>
+<main class="card" id="card">
+  <header>
+    <div>
+      <h1>Attendance <span>Calculator</span></h1>
+      <p class="sub">Know exactly where you stand.</p>
+    </div>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle theme">🌙</button>
+  </header>
 
-    <div class="container" id="mainContainer">
-        <h1>Attendance Tracker</h1>
-        <form id="attendanceForm" onsubmit="event.preventDefault(); calculateAttendance();">
-            <label for="totalClasses"><b>Total Classes</b></label>
-            <input type="number" id="totalClasses" placeholder="e.g., 50" required>
-
-            <label for="attendedClasses"><b>Classes Attended</b></label>
-            <input type="number" id="attendedClasses" placeholder="e.g., 40" required>
-
-            <div id="errorMessage" class="error-message"></div>
-
-            <button type="submit">Check Attendance</button>
-        </form>
-
-        <div id="result" class="result" style="display: none;">
-            <p id="attendancePercentage"></p>
-            <p id="absentClasses"></p>
-            <p id="requiredClasses"></p>
-            <p id="bunkInfo"></p>
-            
-            <!-- Add Share Container -->
-            <div class="share-container">
-                <button id="shareButton" class="share-button">
-                    <!-- Share Icon SVG -->
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="18" cy="5" r="3"></circle>
-                        <circle cx="6" cy="12" r="3"></circle>
-                        <circle cx="18" cy="19" r="3"></circle>
-                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
-                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
-                    </svg>
-                    Share Results
-                </button>
-                <button id="downloadButton" class="download-button">
-                    <!-- Download Icon SVG -->
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                        <polyline points="7 10 12 15 17 10"></polyline>
-                        <line x1="12" y1="15" x2="12" y2="3"></line>
-                    </svg>
-                    Download Image
-                </button>
-            </div>
-            <p id="shareNotSupported">Sharing not supported on this device</p>
-        </div>
-
-        <div class="link-container">
-            <a href="https://hemanthk.me" target="_blank">Profile @hemanthk.me</a>
-        </div>
+  <form id="form" novalidate>
+    <div class="row">
+      <div>
+        <label for="total">Total classes</label>
+        <input type="number" id="total" inputmode="numeric" min="1" placeholder="50">
+      </div>
+      <div>
+        <label for="attended">Attended</label>
+        <input type="number" id="attended" inputmode="numeric" min="0" placeholder="40">
+      </div>
     </div>
 
-    <script>
-        // Your existing calculateAttendance function
-        function calculateAttendance() {
-            const totalClassesInput = document.getElementById('totalClasses');
-            const attendedClassesInput = document.getElementById('attendedClasses');
-            const totalClasses = parseInt(totalClassesInput.value);
-            const attendedClasses = parseInt(attendedClassesInput.value);
-            const resultDiv = document.getElementById('result');
-            const errorMessageDiv = document.getElementById('errorMessage');
+    <div class="target">
+      <label>Target attendance</label>
+      <div class="chips" id="chips">
+        <button type="button" class="chip" data-t="65">65%</button>
+        <button type="button" class="chip active" data-t="75">75%</button>
+        <button type="button" class="chip" data-t="80">80%</button>
+        <button type="button" class="chip" data-t="85">85%</button>
+        <input type="number" class="chip custom" id="customTarget" min="1" max="99" placeholder="Custom" aria-label="Custom target percent">
+      </div>
+    </div>
 
-            // Clear previous error message and hide result div initially
-            errorMessageDiv.textContent = '';
-            resultDiv.style.display = 'none';
+    <div class="error" id="error" role="alert"></div>
+    <button class="primary" type="submit">Check attendance</button>
+  </form>
 
-            // --- Validation ---
-            if (isNaN(totalClasses) || totalClasses <= 0 || isNaN(attendedClasses) || attendedClasses < 0 || attendedClasses > totalClasses) {
-                errorMessageDiv.textContent = "Enter valid numbers (Attended ≤ Total)";
-                return;
-            }
+  <section id="result" aria-live="polite">
+    <div class="ring-wrap">
+      <div class="ring">
+        <svg width="124" height="124" viewBox="0 0 124 124">
+          <circle class="track" cx="62" cy="62" r="52" fill="none" stroke-width="12"/>
+          <circle class="bar" id="bar" cx="62" cy="62" r="52" fill="none" stroke-width="12" stroke-dasharray="326.73" stroke-dashoffset="326.73"/>
+        </svg>
+        <div class="pct"><span id="pctText">0<small>%</small></span></div>
+      </div>
+      <div class="stats">
+        <div><span class="badge" id="badge"></span></div>
+        <div class="stat"><span>Attended</span><b id="sAtt"></b></div>
+        <div class="stat"><span>Missed</span><b id="sMiss"></b></div>
+        <div class="stat"><span>Total</span><b id="sTot"></b></div>
+      </div>
+    </div>
+    <div class="advice" id="advice"></div>
+    <div class="actions" id="actions">
+      <button class="ghost" id="shareBtn" type="button">Share</button>
+      <button class="ghost" id="dlBtn" type="button">Download image</button>
+    </div>
+  </section>
 
-            // --- Calculations ---
-            let attendancePercentage = ((attendedClasses / totalClasses) * 100);
-            const absentClasses = totalClasses - attendedClasses;
+  <footer><a href="https://hemanthk.me" target="_blank" rel="noopener">Made by Hemanth · hemanthk.me</a></footer>
+</main>
 
-            document.getElementById('attendancePercentage').innerHTML = `Attendance: <strong>${attendancePercentage.toFixed(2)}%</strong>`;
-            document.getElementById('absentClasses').innerHTML = `Classes Missed: <strong>${absentClasses}</strong>`;
+<script>
+/* ---------- Pure calculation helpers ---------- */
+function classesToAttend(att, tot, t) {           // min n so (att+n)/(tot+n) >= t/100
+  if (att * 100 >= t * tot) return 0;
+  return Math.ceil((t * tot - 100 * att) / (100 - t));
+}
+function classesCanMiss(att, tot, t) {            // max n so att/(tot+n) >= t/100
+  const n = Math.floor((100 * att - t * tot) / t);
+  return n > 0 ? n : 0;
+}
 
-            let requiredClasses = "";
-            let bunkInfo = "";
+/* ---------- UI ---------- */
+const $ = id => document.getElementById(id);
+let target = 75;
 
-            let currentPercentageForCalc = attendancePercentage;
+function setTarget(v) {
+  target = v;
+  document.querySelectorAll('.chip[data-t]').forEach(c => c.classList.toggle('active', +c.dataset.t === v));
+}
+document.querySelectorAll('.chip[data-t]').forEach(c => c.addEventListener('click', () => {
+  $('customTarget').value = '';
+  setTarget(+c.dataset.t);
+  if ($('result').style.display === 'block') calculate();
+}));
+$('customTarget').addEventListener('input', e => {
+  const v = parseInt(e.target.value, 10);
+  if (v >= 1 && v <= 99) { setTarget(v); document.querySelectorAll('.chip[data-t]').forEach(c => c.classList.remove('active')); }
+});
 
-            // If attendance is below 75%
-            if (currentPercentageForCalc < 75) {
-                let tempTotal = totalClasses;
-                let tempAttended = attendedClasses;
-                let neededFor75 = 0;
+function showError(msg) { const e = $('error'); e.textContent = msg; e.classList.toggle('show', !!msg); }
 
-                // Calculate needed for 75%
-                while ((tempAttended / tempTotal) * 100 < 75) {
-                    tempAttended++;
-                    tempTotal++;
-                    neededFor75++;
-                }
-                requiredClasses = `Need to attend next <strong>${neededFor75}</strong> class(es) for 75%`;
+function calculate() {
+  const tot = parseInt($('total').value, 10);
+  const att = parseInt($('attended').value, 10);
+  showError('');
+  if (isNaN(tot) || isNaN(att) || tot <= 0 || att < 0) return showError('Enter valid numbers for both fields.'), void ($('result').style.display = 'none');
+  if (att > tot) return showError('Attended classes cannot be more than total classes.'), void ($('result').style.display = 'none');
 
-                let neededFor80 = 0;
-                while ((tempAttended / tempTotal) * 100 < 80) {
-                    tempAttended++;
-                    tempTotal++;
-                    neededFor80++;
-                }
+  const pct = att / tot * 100;
+  const miss = tot - att;
+  const color = pct >= target + 5 ? 'good' : pct >= target ? 'warn' : 'bad';
 
-                if (neededFor80 > 0) {
-                    let totalNeededFor80 = neededFor75 + neededFor80;
-                    requiredClasses += ` and attend <strong>${totalNeededFor80}</strong> total class(es) to reach 80%.`;
-                } else {
-                    requiredClasses += `.`;
-                }
+  $('result').style.display = 'block';
+  $('pctText').innerHTML = pct.toFixed(1) + '<small>%</small>';
+  $('sAtt').textContent = att; $('sMiss').textContent = miss; $('sTot').textContent = tot;
+  const bar = $('bar');
+  bar.style.stroke = `var(--${color})`;
+  bar.style.strokeDashoffset = 326.73 * (1 - Math.min(pct, 100) / 100);
+  const badge = $('badge');
+  badge.className = 'badge ' + color;
+  badge.textContent = pct >= target + 5 ? 'Safe' : pct >= target ? 'Borderline' : 'Below target';
 
-                bunkInfo = "";
-            }
-            // If attendance is between 75% and 80%
-            else if (currentPercentageForCalc >= 75 && currentPercentageForCalc < 80) {
-                let tempTotal = totalClasses;
-                let tempAttended = attendedClasses;
-                let i = 0;
+  let html;
+  if (pct >= target) {
+    const m = classesCanMiss(att, tot, target);
+    html = m > 0
+      ? `<p>You can miss the next <strong>${m}</strong> class${m > 1 ? 'es' : ''} and still stay at ${target}%.</p>`
+      : `<p>You're at the edge. <strong>Don't miss</strong> the next class if you want to stay at ${target}%.</p>`;
+    html += `<p>Attendance would drop to ${(att / (tot + m) * 100).toFixed(2)}% after that.</p>`;
+  } else {
+    const n = classesToAttend(att, tot, target);
+    html = `<p>Attend the next <strong>${n}</strong> class${n > 1 ? 'es' : ''} in a row to reach ${target}%.</p>`;
+    html += `<p>You'd be at ${((att + n) / (tot + n) * 100).toFixed(2)}% after ${n} more.</p>`;
+  }
+  // always show the other common threshold too
+  const other = target === 75 ? 80 : 75;
+  if (other !== target) {
+    html += pct >= other
+      ? `<p>For ${other}%: you can miss ${classesCanMiss(att, tot, other)} more.</p>`
+      : `<p>For ${other}%: attend ${classesToAttend(att, tot, other)} in a row.</p>`;
+  }
+  $('advice').innerHTML = html;
+  updateActions();
+}
+$('form').addEventListener('submit', e => { e.preventDefault(); calculate(); });
 
-                while (((tempAttended) / (tempTotal + 1)) * 100 >= 75) {
-                    tempTotal++;
-                    i++;
-                }
+/* ---------- Share / download ---------- */
+const canShare = !!navigator.share;
+function updateActions() { $('shareBtn').style.display = canShare ? 'block' : 'none'; }
 
-                if (i > 0) {
-                    bunkInfo = `Can miss next <strong>${i}</strong> class(es) for 75%.`;
-                } else {
-                    bunkInfo = `Cannot miss next class for 75%.`;
-                }
+async function snapshot() {
+  const actions = $('actions'); actions.style.visibility = 'hidden';
+  try {
+    return await html2canvas($('card'), { backgroundColor: getComputedStyle(document.body).getPropertyValue('--card').trim() || '#fff', scale: 2, logging: false });
+  } finally { actions.style.visibility = 'visible'; }
+}
+$('dlBtn').addEventListener('click', async () => {
+  try {
+    const c = await snapshot();
+    const a = document.createElement('a');
+    a.href = c.toDataURL('image/png'); a.download = 'attendance-results.png';
+    document.body.appendChild(a); a.click(); a.remove();
+  } catch (e) { alert('Could not generate the image.'); }
+});
+$('shareBtn').addEventListener('click', async () => {
+  const text = `Attendance: ${$('pctText').textContent}\n${$('advice').innerText}`;
+  try {
+    const c = await snapshot();
+    const blob = await new Promise(r => c.toBlob(r, 'image/png'));
+    const file = new File([blob], 'attendance-results.png', { type: 'image/png' });
+    const data = { title: 'My attendance', text, files: [file] };
+    await navigator.share(navigator.canShare && navigator.canShare(data) ? data : { title: data.title, text });
+  } catch (e) { if (e.name !== 'AbortError') alert('Sharing failed on this device.'); }
+});
 
-                tempTotal = totalClasses;
-                tempAttended = attendedClasses;
-                let j = 0;
-                while ((tempAttended / tempTotal) * 100 < 80) {
-                    tempAttended++;
-                    tempTotal++;
-                    j++;
-                }
-                if (j > 0) {
-                    requiredClasses = `Need to attend next <strong>${j}</strong> class(es) for 80%.`;
-                } else {
-                    requiredClasses = "";
-                }
-            }
-            // Attendance is 80% or above
-            else {
-                let tempTotal = totalClasses;
-                let tempAttended = attendedClasses;
-                let bunkableFor75 = 0;
-
-                while (((tempAttended) / (tempTotal + 1)) * 100 >= 75) {
-                    tempTotal++;
-                    bunkableFor75++;
-                }
-                if (bunkableFor75 > 0) {
-                    bunkInfo = `Can miss next <strong>${bunkableFor75}</strong> class(es) for 75%.`;
-                } else {
-                    bunkInfo = `Cannot miss next class for 75%.`;
-                }
-
-                tempTotal = totalClasses;
-                tempAttended = attendedClasses;
-                let bunkableFor80 = 0;
-
-                while (((tempAttended) / (tempTotal + 1)) * 100 >= 80) {
-                    tempTotal++;
-                    bunkableFor80++;
-                }
-
-                if (bunkableFor80 > 0) {
-                    if (bunkInfo.startsWith("Can miss")) {
-                        if (bunkableFor80 !== bunkableFor75) {
-                            bunkInfo += ` (Can miss <strong>${bunkableFor80}</strong> for 80%).`;
-                        }
-                    } else {
-                        bunkInfo += ` Can miss <strong>${bunkableFor80}</strong> for 80%.`;
-                    }
-                } else {
-                    if (bunkInfo.endsWith('.')) {
-                        bunkInfo += " Cannot miss next class for 80%.";
-                    } else {
-                        bunkInfo += ". Cannot miss next class for 80%.";
-                    }
-                }
-                requiredClasses = "";
-            }
-
-            // --- Display Results ---
-            document.getElementById('requiredClasses').innerHTML = requiredClasses;
-            document.getElementById('requiredClasses').style.display = requiredClasses ? 'block' : 'none';
-
-            document.getElementById('bunkInfo').innerHTML = bunkInfo;
-            document.getElementById('bunkInfo').style.display = bunkInfo ? 'block' : 'none';
-
-            resultDiv.style.display = 'block';
-            
-            // Check device capabilities and show appropriate buttons
-            updateShareButtons();
-        }
-
-        // Helper function to determine if the device is mobile
-        function isMobileDevice() {
-            return /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
-        }
-
-        // Function to update share buttons based on device capabilities
-        function updateShareButtons() {
-            const shareButton = document.getElementById('shareButton');
-            const downloadButton = document.getElementById('downloadButton');
-            const shareNotSupported = document.getElementById('shareNotSupported');
-            
-            // Mobile with share capability
-            if (navigator.share && isMobileDevice()) {
-                shareButton.style.display = 'flex';
-                downloadButton.style.display = 'none';
-                shareNotSupported.style.display = 'none';
-            } 
-            // Desktop or mobile without share capability
-            else {
-                if (isMobileDevice()) {
-                    // Mobile without share capability
-                    shareButton.style.display = 'none';
-                    downloadButton.style.display = 'flex';
-                    downloadButton.style.width = '100%';
-                    shareNotSupported.style.display = 'block';
-                } else {
-                    // Desktop - always show download button
-                    shareButton.style.display = 'none';
-                    downloadButton.style.display = 'flex';
-                    downloadButton.style.width = '100%';
-                    shareNotSupported.style.display = 'none';
-                }
-            }
-        }
-
-        // Function to capture and download the entire container as an image
-        async function captureAndDownload() {
-            try {
-                const containerElement = document.getElementById('mainContainer');
-                
-                // Temporarily hide buttons for clean screenshot
-                const shareContainer = document.querySelector('.share-container');
-                const originalDisplay = shareContainer.style.display;
-                shareContainer.style.display = 'none';
-                document.getElementById('shareNotSupported').style.display = 'none';
-                
-                // Take screenshot of entire container
-                const canvas = await html2canvas(containerElement, {
-                    backgroundColor: '#ffffff',
-                    scale: 2, // Higher quality
-                    logging: false
-                });
-                
-                // Restore buttons
-                shareContainer.style.display = originalDisplay;
-                
-                // Create download link
-                const dataUrl = canvas.toDataURL('image/png');
-                const downloadLink = document.createElement('a');
-                downloadLink.href = dataUrl;
-                downloadLink.download = 'attendance-results.png';
-                
-                // Trigger download
-                document.body.appendChild(downloadLink);
-                downloadLink.click();
-                document.body.removeChild(downloadLink);
-                
-            } catch (error) {
-                console.error('Error capturing and downloading:', error);
-                alert('Failed to generate and download the image.');
-            }
-        }
-
-        // Function to share the entire container as an image on mobile
-        async function shareResults() {
-            try {
-                const containerElement = document.getElementById('mainContainer');
-                
-                // Temporarily hide buttons for clean screenshot
-                const shareContainer = document.querySelector('.share-container');
-                const originalDisplay = shareContainer.style.display;
-                shareContainer.style.display = 'none';
-                document.getElementById('shareNotSupported').style.display = 'none';
-                
-                // Take screenshot of entire container
-                const canvas = await html2canvas(containerElement, {
-                    backgroundColor: '#ffffff',
-                    scale: 2, // Higher quality
-                    logging: false
-                });
-                
-                // Restore buttons
-                shareContainer.style.display = originalDisplay;
-                
-                // Extract text for fallback sharing
-                const attendanceText = document.getElementById('attendancePercentage').textContent;
-                const absentText = document.getElementById('absentClasses').textContent;
-                const requiredText = document.getElementById('requiredClasses').textContent || '';
-                const bunkText = document.getElementById('bunkInfo').textContent || '';
-                
-                const shareText = `${attendanceText}\n${absentText}\n${requiredText ? requiredText + '\n' : ''}${bunkText ? bunkText : ''}`;
-                
-                // Convert canvas to blob for sharing
-                canvas.toBlob(async function(blob) {
-                    try {
-                        // Create a file from the blob
-                        const file = new File([blob], 'attendance-results.png', { type: 'image/png' });
-                        
-                        // Create share data
-                        const shareData = {
-                            title: 'My Attendance Results',
-                            text: shareText,
-                            files: [file]
-                        };
-                        
-                        // Check if the browser supports sharing with files
-                        if (!navigator.canShare || (navigator.canShare && !navigator.canShare(shareData))) {
-                            // Files not supported, share without files
-                            await navigator.share({
-                                title: 'My Attendance Results',
-                                text: shareText
-                            });
-                        } else {
-                            // Share with files
-                            await navigator.share(shareData);
-                        }
-                    } catch (error) {
-                        console.error('Error in sharing with blob:', error);
-                        // Fall back to text-only sharing
-                        await navigator.share({
-                            title: 'My Attendance Results',
-                            text: shareText
-                        });
-                    }
-                }, 'image/png');
-                
-            } catch (error) {
-                console.error('Error sharing:', error);
-                alert('Sharing failed. Your browser may not support this feature.');
-            }
-        }
-
-        // When the document is ready, set up event listeners
-        document.addEventListener('DOMContentLoaded', function() {
-            const shareButton = document.getElementById('shareButton');
-            const downloadButton = document.getElementById('downloadButton');
-            
-            // Set up share button click handler
-            shareButton.addEventListener('click', shareResults);
-            
-            // Set up download button click handler
-            downloadButton.addEventListener('click', captureAndDownload);
-            
-            // Check device capabilities on load
-            updateShareButtons();
-        });
-    </script>
+/* ---------- Theme ---------- */
+function applyTheme(t) { document.documentElement.dataset.theme = t; $('themeBtn').textContent = t === 'dark' ? '☀️' : '🌙'; }
+let saved = null; try { saved = localStorage.getItem('theme'); } catch (e) {}
+applyTheme(saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+$('themeBtn').addEventListener('click', () => {
+  const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(t); try { localStorage.setItem('theme', t); } catch (e) {}
+});
+updateActions();
+</script>
 </body>
 </html>
